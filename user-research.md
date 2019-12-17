@@ -5,12 +5,12 @@
 <h2>Timesheet Inputters</h2>
 
 
-![timesheet-inputters-user-journey.jpg](/timesheet-inputters-user-journey.jpg)
+![timesheet-inputters-user-journey.jpg](uploads/timesheet-inputters-user-journey.jpg)
 
-<p><a href="timesheet-inputters-user-journey.pdf" target="_blank">Download User Journey (PDF)</a></p>
+<p><a href="uploads/timesheet-inputters-user-journey.pdf" target="_blank">Download User Journey (PDF)</a></p>
 
 <h2>Timesheet Managers</h2>
 
-![timesheet-managers-user-journey.jpg](/timesheet-managers-user-journey.jpg)
+![timesheet-managers-user-journey.jpg](uploads/timesheet-managers-user-journey.jpg)
 
-<p><a href="timesheet-managers-user-journey.pdf" target="_blank">Download User Journey (PDF)</a></p>
+<p><a href="uploads/timesheet-managers-user-journey.pdf" target="_blank">Download User Journey (PDF)</a></p>
