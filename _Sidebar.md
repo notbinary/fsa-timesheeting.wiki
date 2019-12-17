@@ -35,7 +35,7 @@
 - [Service process flow](service-process-flow)
 - [Service task flow](Service Taskflow)
 - [Service timeline](timeline)
-- [Service success criteria](service-success criteria)
+- [Service success criteria](service-success%20criteria)
 - [Service constraints](service-constraints)
 - [Volumes & metrics](volumes-and-metrics)
 
@@ -56,9 +56,9 @@
 
 **Prototyping**
 
-- [Prototyping Design Considerations](prototyping-design considerations)
-- [Prototype analysis](Prototype analysis)
-- [Timesheet Entry Walkthrough](https://docs.google.com/presentation/d/1SabTDWI78DRQlKWlb6EMn03YZ1tgdwCw76NTexphaHE)
+- [Prototyping Design Considerations](prototyping-design%20considerations)
+- [Prototype analysis](Prototype%20analysis)
+- [Timesheet%20Entry%20Walkthrough](https://docs.google.com/presentation/d/1SabTDWI78DRQlKWlb6EMn03YZ1tgdwCw76NTexphaHE)
 
 **Reference**
 
