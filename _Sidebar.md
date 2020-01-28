@@ -56,8 +56,8 @@
 
 **Prototyping**
 
-- [Prototyping Design Considerations](prototyping-design considerations)
-- [Prototype analysis](Prototype analysis)
+- [Prototyping Design Considerations](prototyping-design%20considerations)
+- [Prototype analysis](Prototype%20analysis)
 - [Timesheet Entry Walkthrough](https://docs.google.com/presentation/d/1SabTDWI78DRQlKWlb6EMn03YZ1tgdwCw76NTexphaHE)
 
 **Reference**
