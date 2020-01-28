@@ -91,11 +91,11 @@
 <p><b>Photographs:</b></p>
 <p>Team workspace</p>
   
-![team_workspace_-_desk_1.jpg](/team_workspace_-_desk_1.jpg)
+![team_workspace_-_desk_1.jpg](uploads/team_workspace_-_desk_1.jpg)
 
 <p>Employee inputting timesheet with our User Researcher</p>
 
-![team_workspace_-_timesheeting.jpg](/team_workspace_-_timesheeting.jpg)
+![team_workspace_-_timesheeting.jpg](uploads/team_workspace_-_timesheeting.jpg)
 
 </br>
 

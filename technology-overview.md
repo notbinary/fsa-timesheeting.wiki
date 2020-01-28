@@ -33,7 +33,7 @@ The FSA HR system provides both a source of user account information and a desti
 
 The following image summarises key aspects of the timesheeting system context. It is not intended to be exhaustive, but rather to highlight specific areas and to provide an indicative overview.
 
-![timesheeting_overview.jpg](/timesheeting_overview.jpg)
+![timesheeting_overview.jpg](uploads/timesheeting_overview.jpg)
 
 This image illustrates that the context around the timesheeting application itself includes:
  * the device(s) inspection teams use to enter timesheets

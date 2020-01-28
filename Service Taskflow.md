@@ -9,7 +9,7 @@ It also includes notes on the knowledge required by users to complete tasks and 
 The service taskflow can be used to compare prototype concepts with the current process.
 
 DRAFT DIAGRAM
-![fsa_timesheeting_service_submit_&_amend_as_is_task_flow_2019_10_09.jpg](/fsa_timesheeting_service_submit_&_amend_as_is_task_flow_2019_10_09.jpg)
+![fsa_timesheeting_service_submit_&_amend_as_is_task_flow_2019_10_09.jpg](uploads/fsa_timesheeting_service_submit_&_amend_as_is_task_flow_2019_10_09.jpg)
 
-Click to open and zoom: [fsa_timesheeting_service_timesheet_submit_&_amend_as_is_task_flow_2019_10_09.pdf](/fsa_timesheeting_service_timesheet_submit_&_amend_as_is_task_flow_2019_10_09.pdf)
+Click to open and zoom: [fsa_timesheeting_service_timesheet_submit_&_amend_as_is_task_flow_2019_10_09.pdf](uploads/fsa_timesheeting_service_timesheet_submit_&_amend_as_is_task_flow_2019_10_09.pdf)
 

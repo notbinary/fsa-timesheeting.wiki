@@ -6,7 +6,7 @@ SIR hosts a number of applications in a SQL Server database, including timesheet
 
 The following diagram from David Brown provides an overview of the applications hosted by the Single Information Repository (SIR) database illustrated above and the interconnection with other FSA systems. This view provides a context for understanding the interconnection of back-office dependencies in the timesheeting process:
 
-![sir_flow.jpg](/sir_flow.jpg)
+![sir_flow.jpg](uploads/sir_flow.jpg)
 
 ## Finance system
 

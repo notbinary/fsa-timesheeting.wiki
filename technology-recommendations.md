@@ -26,7 +26,7 @@ The following diagram illustrates a typical API-first web application architectu
 
 A key benefit to this approach is that it provides the most flexibility to optimise the user experience to meet the needs of Timesheeting users. 
 
-![timesheet-architecture-option.jpg](/timesheet-architecture-option.jpg)
+![timesheet-architecture-option.jpg](uploads/timesheet-architecture-option.jpg)
 
 Key points to note here are:
 
@@ -71,5 +71,5 @@ Moving from a defacto to an explicit API would clearly identify dependencies bet
 
 The following diagram outlines at a high level how timesheeting might look with explicit API dependencies. NB: APIs for SIR applications could start out as direct read-only translations of database tables in order to minimise initial time-to-value:
 
-![timesheeting_api_deependencies.png](/timesheeting_api_deependencies.png)
+![timesheeting_api_deependencies.png](uploads/timesheeting_api_deependencies.png)
 ([original diagram here](https://docs.google.com/drawings/d/19FLaXBbKU0yKYljiUmLmP17H5GcFBa0uZGjUXV990yc))

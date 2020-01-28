@@ -1,5 +1,5 @@
 
-![2019_10_23_prototyping_scorecard_example.png](/2019_10_23_prototyping_scorecard_example.png)
+![2019_10_23_prototyping_scorecard_example.png](uploads/2019_10_23_prototyping_scorecard_example.png)
 ## Using prototype scorecards
 
 In the Prototyping Phase, we are exploring ideas for improving the Timesheeting Service.

@@ -15,7 +15,7 @@ The flow diagram focusses on the parts of the timesheeting service that cover su
 
 The diagram does not include downstream processes that use timesheet data for charging or payment processing, or using timesheet information to maintain Statements of Resource.
 
-![fsa_timesheeting_service_process_flow_2019_10_02.jpg](/fsa_timesheeting_service_process_flow_2019_10_02.jpg)
+![fsa_timesheeting_service_process_flow_2019_10_02.jpg](uploads/fsa_timesheeting_service_process_flow_2019_10_02.jpg)
 
-Click to open and zoom: [fsa_timesheeting_service_process_flow_2019_10_02.pdf](/fsa_timesheeting_service_process_flow_2019_10_02.pdf)
+Click to open and zoom: [fsa_timesheeting_service_process_flow_2019_10_02.pdf](uploads/fsa_timesheeting_service_process_flow_2019_10_02.pdf)
 

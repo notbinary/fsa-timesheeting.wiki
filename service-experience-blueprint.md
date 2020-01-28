@@ -1,8 +1,8 @@
 ## Meat Plant Inspection Timesheeting Service Blueprint (Sept 2019)
 
-![uploads/2019_09_19_fsa_meat_plant_inspection_service_blueprint_v1.png](uploads/2019_09_19_fsa_meat_plant_inspection_service_blueprint_v1.png)
+![2019_09_19_fsa_meat_plant_inspection_service_blueprint_v1.png](uploads/2019_09_19_fsa_meat_plant_inspection_service_blueprint_v1.png)
 
-Click to open and zoom: [uploads/fsa_timesheeting_service_experience_2019_09_19.pdf](uploads/fsa_timesheeting_service_experience_2019_09_19.pdf)
+Click to open and zoom: [fsa_timesheeting_service_experience_2019_09_19.pdf](uploads/fsa_timesheeting_service_experience_2019_09_19.pdf)
 
 ## Understand the service blueprint
 The blueprint provides a consolidated view of the timesheeting service, showing the lifecycle of timesheet information in relation to meat plant inspections. It is organised around a number of high-level activities that cover defining, implementing, managing and using the timesheeting application and using the data that it helps to capture. 

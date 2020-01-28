@@ -17,11 +17,11 @@ The overall SIR database contains 400m rows. Of the total number of rows, 90% ar
 
 The following chart shows the distribution of row-counts across tables in the database, illustrating that the bulk of rows are in a small subset of the database tables:
 
-![sir-clean.png](/sir-clean.png)
+![sir-clean.png](uploads/sir-clean.png)
 
 Taking the top 20 tables by row count helps to show the distribution more clearly - i.e. the number of rows in the top two tables significantly outnumbers the rows in all other tables:
 
-![sir-top20.png](/sir-top20.png)
+![sir-top20.png](uploads/sir-top20.png)
 
 ### Unused tables
 
@@ -38,5 +38,5 @@ According to the BDO SIR Report, 234 of 615 tables (38%) are believed to be unus
 
 The following diagram illustrates the core timesheeting tables, plus supporting reference tables from SIR. This illustrates that Plants/Sites and People/Contracts are key supporting areas of SIR for Timesheeting:
 
-![timesheet_database_tables.jpg](/timesheet_database_tables.jpg)
+![timesheet_database_tables.jpg](uploads/timesheet_database_tables.jpg)
 
