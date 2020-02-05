@@ -2,7 +2,6 @@
 # Headline Post-Discovery Recommendations 
 > 1. **Prototype user experience improvements** [...](#1-prototype-user-experience-improvements)
 > 2. **Investigate remote access options** [...](#2-investigate-remote-access-options)
-{.is-success}
 
 # Summary of Findings 
 ## Themes
